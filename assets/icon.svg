@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>Chroma Windows</title>
+  <rect x="10" y="12" width="78" height="64" rx="11" fill="#1a73e8"/>
+  <rect x="25" y="29" width="78" height="64" rx="11" fill="#d01884"/>
+  <rect x="40" y="46" width="78" height="64" rx="11" fill="#fa903e"/>
+  <rect x="47" y="62" width="64" height="41" rx="5" fill="#ffffff"/>
+</svg>

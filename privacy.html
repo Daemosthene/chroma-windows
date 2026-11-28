@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Chroma Windows</title>
+<meta name="description" content="How the Chroma Windows browser extension handles your data.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a href="index.html" aria-label="Chroma Windows home">
+      <img class="logo logo-light" src="assets/wordmark-light.png" alt="Chroma Windows" width="280" height="64">
+      <img class="logo logo-dark" src="assets/wordmark-dark.png" alt="Chroma Windows" width="280" height="64">
+    </a>
+    <nav><a href="index.html">Home</a><a href="privacy.html" aria-current="page">Privacy</a></nav>
+  </header>
+
+  <main class="doc">
+    <h1>Privacy policy</h1>
+    <p class="updated">Effective November 28, 2026</p>
+
+    <p>
+      Chroma Windows is a browser extension that gives each browser window its own
+      color, number and hotkey. It's built so your browsing stays on your computer.
+      This page explains exactly what the extension stores, where, and why.
+    </p>
+
+    <h2>The short version</h2>
+    <ul>
+      <li>Everything the extension saves stays in your browser.</li>
+      <li>No analytics, no tracking, no ads, and no selling or sharing of data.</li>
+      <li>The only server the extension talks to is ExtensionPay, and only to check
+        whether you've bought Pro. It never sends your tabs, windows or labels.</li>
+      <li>If you turn on Pro sync, your saved windows travel through your own Chrome
+        sync account, the same way Chrome syncs your bookmarks.</li>
+    </ul>
+
+    <h2>What the extension stores on your computer</h2>
+    <p>
+      To remember your windows, Chroma Windows saves these in your browser's extension
+      storage (<code>chrome.storage.local</code>), on your computer only:
+    </p>
+    <ul>
+      <li>For each window you color: its color, the label you type, its number, and the
+        addresses (URLs) of its tabs, so it can recognize the window after a restart and
+        reopen it.</li>
+      <li>Your settings, such as the label style and badge style.</li>
+      <li>Saved workspaces (Pro): names you give them, and the colors, labels and tab
+        addresses of their windows.</li>
+      <li>Whether you have Pro, and when that was last checked.</li>
+    </ul>
+    <p>
+      The extension also reads tab titles and addresses while its popup is open, to show
+      and search your windows. Those aren't saved beyond what's listed above.
+      Incognito windows are never saved after they close.
+    </p>
+
+    <h2>Sync across computers (Pro, off unless you turn it on)</h2>
+    <p>
+      If you turn on <em>Sync with my other computers</em>, the extension puts your
+      remembered windows (color, label, and up to 25 tab addresses each), their order,
+      your saved workspaces and your settings into <code>chrome.storage.sync</code>.
+      Chrome then syncs that data through your Google account to your other computers
+      where you're signed in to Chrome with sync on. It's handled by Google under
+      <a href="https://policies.google.com/privacy">Google's privacy policy</a>, and you
+      can protect it with Chrome's sync passphrase. The extension's developer can't see
+      it. Incognito windows never sync.
+    </p>
+
+    <h2>Buying Pro</h2>
+    <p>
+      Chroma Windows Pro is sold through <a href="https://extensionpay.com">ExtensionPay</a>,
+      with payments processed by <a href="https://stripe.com">Stripe</a>.
+    </p>
+    <ul>
+      <li>When you buy or restore Pro, you enter your email and payment details on
+        ExtensionPay's and Stripe's own pages, not in the extension. Card details are
+        handled by Stripe and are never seen by the extension or its developer.</li>
+      <li>ExtensionPay keeps your email and whether you've paid, so you can restore Pro on
+        another computer. The developer can see buyers' emails and payment records in
+        ExtensionPay and Stripe, and uses them only to provide and support Pro.</li>
+      <li>To check whether you have Pro, the extension sends ExtensionPay a random key
+        created for your install. It sends nothing about your tabs or windows.</li>
+      <li>ExtensionPay's code inside the extension keeps that key and your Pro status
+        (which can include the email you paid with) in Chrome's sync storage, so Chrome
+        may sync them between your computers even when Chroma Windows' own sync is off.</li>
+      <li>The extension runs a small script from ExtensionPay on extensionpay.com pages
+        only, so it can unlock Pro as soon as your payment goes through.</li>
+    </ul>
+    <p>
+      See <a href="https://extensionpay.com">ExtensionPay</a> and
+      <a href="https://stripe.com/privacy">Stripe's privacy policy</a> for how they handle data.
+    </p>
+
+    <h2>Permissions the extension asks for</h2>
+    <table>
+      <thead><tr><th scope="col">Permission</th><th scope="col">Why</th></tr></thead>
+      <tbody>
+        <tr><td>Tabs</td><td>Read tab titles and addresses to show, search, remember and reopen your windows.</td></tr>
+        <tr><td>Tab groups</td><td>Put a window's tabs into one colored, labeled group.</td></tr>
+        <tr><td>Storage</td><td>Save your windows and settings, and sync them if you turn on sync.</td></tr>
+        <tr><td>extensionpay.com</td><td>Let ExtensionPay's page tell the extension that a payment finished.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Deleting your data</h2>
+    <ul>
+      <li><strong>Forget</strong> or <strong>Remove color</strong> in the popup deletes a
+        window's saved data. Deleting a workspace deletes it.</li>
+      <li>Uninstalling the extension deletes everything it stored on that computer.</li>
+      <li>To delete synced data, turn off sync in the extension and remove its data from
+        Chrome sync (in Chrome's settings, under sync, you can review and reset synced data).</li>
+      <li>To have your email removed from ExtensionPay, contact the developer at the
+        address below.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>Chroma Windows isn't directed at children under 13 and doesn't knowingly collect their data.</p>
+
+    <h2>Changes</h2>
+    <p>
+      If this policy changes, the new version will be posted on this page with a new
+      effective date. Changes that affect how your data is handled will also be noted
+      in the extension's update notes.
+    </p>
+
+    <h2>Contact</h2>
+    <p>Questions about privacy: <a href="mailto:ChromaWindows@proton.me">ChromaWindows@proton.me</a></p>
+  </main>
+
+  <footer class="site">
+    <p>Chroma Windows · <a href="privacy.html">Privacy policy</a></p>
+  </footer>
+</div>
+</body>
+</html>

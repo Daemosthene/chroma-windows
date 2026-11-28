@@ -1,0 +1,90 @@
+/* Chroma Windows website. System fonts only, so the site loads nothing from
+   other servers, in keeping with the extension. */
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --fg: #1f2430;
+  --muted: #5f6368;
+  --line: #e3e3e3;
+  --panel: #f6f7f9;
+  --accent: #1a73e8;
+  --pink: #d01884;
+  --orange: #fa903e;
+  font: 17px/1.6 system-ui, "Segoe UI", -apple-system, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141821;
+    --fg: #eef0f3;
+    --muted: #a3a9b3;
+    --line: #2c3240;
+    --panel: #1b202b;
+    --accent: #8ab4f8;
+  }
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); }
+a { color: var(--accent); }
+img { max-width: 100%; height: auto; }
+
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+header.site {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px 0;
+}
+header.site nav { display: flex; gap: 20px; font-size: 15px; }
+.logo { height: 40px; width: auto; display: block; }
+.logo-dark { display: none; }
+@media (prefers-color-scheme: dark) {
+  .logo-light { display: none; }
+  .logo-dark { display: block; }
+}
+
+.hero { padding: 32px 0 16px; }
+.hero h1 { font-size: clamp(32px, 6vw, 52px); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 16px; }
+.hero p { font-size: 20px; color: var(--muted); margin: 0 0 28px; max-width: 640px; }
+.hero img { border-radius: 14px; margin-top: 12px; }
+
+.button {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 10px;
+  background: #1a73e8;
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+}
+.button:hover { background: #1765cc; }
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin: 40px 0;
+  padding: 0;
+  list-style: none;
+}
+.features li { padding: 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+.features h3 { margin: 0 0 6px; font-size: 18px; }
+.features p { margin: 0; color: var(--muted); font-size: 15px; }
+
+section { margin: 48px 0; }
+h2 { font-size: 26px; letter-spacing: -0.01em; margin: 0 0 12px; }
+.price { font-size: 15px; color: var(--muted); }
+
+.doc h1 { font-size: 36px; letter-spacing: -0.02em; margin: 24px 0 4px; }
+.doc .updated { color: var(--muted); margin: 0 0 32px; }
+.doc h2 { font-size: 22px; margin: 36px 0 8px; }
+.doc li { margin-bottom: 6px; }
+.doc table { border-collapse: collapse; width: 100%; font-size: 15px; }
+.doc th, .doc td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+
+footer.site { margin-top: 64px; padding: 24px 0 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+footer.site a { color: inherit; }
